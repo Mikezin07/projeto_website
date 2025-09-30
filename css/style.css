@@ -1,3 +1,105 @@
-.body{
-    background-color: aqua;
+/* style.css */
+
+/* --- RESET BÁSICO E ESTILO GLOBAL --- */
+body {
+    /* Fundo suave e claro para a página toda */
+    background-color: #e9ecef; 
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0; /* Remove margens padrão do navegador */
+    color: #333; /* Cor do texto padrão */
+}
+
+/* --- BARRA DE NAVEGAÇÃO (NAV) --- */
+.navegacao {
+    /* Cor de fundo primária (azul escuro) */
+    background-color: #343a40; 
+    color: white;
+    padding: 15px 30px;
+    display: flex; /* Alinha o logo e os links lado a lado */
+    justify-content: space-between; /* Espaço entre o logo e os links */
+    align-items: center;
+}
+
+.navegacao .logo {
+    color: #00bcd4; /* Azul ciano para destacar a logo */
+    font-size: 1.5em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navegacao .links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navegacao .links a:hover {
+    color: #ffc107; /* Amarelo no hover para feedback visual */
+}
+
+/* --- CABEÇALHO (HEADER) / SEÇÃO HERO --- */
+.cabecalho {
+    /* Fundo com uma cor complementar (verde) */
+    background-color: #28a745; 
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    margin-top: 0;
+    font-size: 2.5em;
+}
+
+/* --- CONTEÚDO PRINCIPAL (MAIN) --- */
+.conteudo-principal {
+    padding: 30px;
+}
+
+/* --- SEÇÃO 1: INFORMAÇÕES GERAIS --- */
+.secao-info {
+    background-color: white; /* Fundo branco para contraste */
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para profundidade */
+}
+
+/* --- SEÇÃO 2: DETALHES E LISTAS --- */
+.secao-secundaria {
+    /* Fundo cinza um pouco mais escuro para diferenciar da seção 1 */
+    background-color: #f8f9fa; 
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #ff6347; /* Borda lateral vermelha (Tomate) para destaque */
+}
+
+/* --- BOTÃO DESTAQUE --- */
+.botao-destaque {
+    /* Fundo laranja para chamar a atenção */
+    background-color: #fd7e14; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.botao-destaque:hover {
+    /* Laranja mais escuro no hover */
+    background-color: #e85a0c; 
+}
+
+/* --- RODAPÉ (FOOTER) --- */
+.rodape {
+    /* Fundo escuro igual à navegação */
+    background-color: #343a40; 
+    color: #adb5bd; /* Cinza claro para o texto */
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
 }
